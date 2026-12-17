@@ -127,3 +127,4 @@ LBP.exe [dossier_des_objets] [modele.onnx]          cnn/main.cpp   (défaut : C:
 - [Section 3](https://github.com/seydi-alioune-gueye/lbp-section3-metriques)
 - [Section 4](https://github.com/seydi-alioune-gueye/lbp-section4-multiechelle)
 - [Section 5](https://github.com/seydi-alioune-gueye/lbp-section5-augmentation)
+- [Deep learning (Keras)](https://github.com/seydi-alioune-gueye/lbp-section8-deeplearning)
