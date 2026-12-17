@@ -1,0 +1,9 @@
+Distance;Vues;Taille;Reconnaissance;chaussure;jouet;bouteille;sac;boitier
+SAD;1 vue (face);1280;96.1905;21;18;21;21;20
+SAD;5 vues bout a bout;6400;98.0952;21;19;21;21;21
+SAD;5 vues : maximum;1280;99.0476;21;21;21;21;20
+SAD;5 vues : moyenne;1280;97.1429;21;19;21;21;20
+cosinus;1 vue (face);1280;96.1905;21;18;21;21;20
+cosinus;5 vues bout a bout;6400;99.0476;21;21;21;21;20
+cosinus;5 vues : maximum;1280;98.0952;21;20;21;21;20
+cosinus;5 vues : moyenne;1280;98.0952;21;20;21;21;20

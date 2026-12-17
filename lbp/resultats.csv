@@ -1,0 +1,9 @@
+Echelle;Vues;Taille;Reconnaissance;chaussure;jouet;bouteille;sac;boitier
+simple;1 vue (face);256;72.381;12;11;18;18;17
+simple;5 vues bout a bout;1280;85.7143;19;11;19;21;20
+simple;5 vues : maximum;256;84.7619;19;10;19;21;20
+simple;5 vues : moyenne;256;88.5714;20;12;20;21;20
+multi;1 vue (face);3584;85.7143;19;11;21;21;18
+multi;5 vues bout a bout;17920;89.5238;19;13;21;21;20
+multi;5 vues : maximum;3584;91.4286;20;14;21;21;20
+multi;5 vues : moyenne;3584;91.4286;20;14;21;21;20
